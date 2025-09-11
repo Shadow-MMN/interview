@@ -14,7 +14,7 @@ const SearchBar = ({ setResults, setLoading, setError }) => {
     }
     try {
       const response = await axios.get(
-        `https://trustpilot-company-and-reviews-data.p.rapidapi.com/company-search?query=bestbuy&page=1&min_rating=any&min_review_count=any&locale=en-US`,
+        `https://trustpilot-company-and-reviews-data.p.rapidapi.com/company-search?query=${value}&page=1&min_rating=any&min_review_count=any&locale=en-US`,
         {
           headers: {
             "x-rapidapi-host":
